@@ -9,4 +9,4 @@ The project is composed of five different Web Services modules and one client we
 * [Adapter Services](https://github.com/introSDE-FinalProject-2016/AdapterServices)  
 * [Local Database Services](https://github.com/introSDE-FinalProject-2016/LocalDatabaseServices)  
 
-All web services are ready to be deployed to Heroku using my appropriate [buildpack](https://github.com/yuly-sanchez/heroku-buildpack-ant).
+All web services are ready to be deployed to Heroku using the appropriate [buildpack](https://github.com/yuly-sanchez/heroku-buildpack-ant).
