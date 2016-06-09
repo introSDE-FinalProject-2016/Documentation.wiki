@@ -1,29 +1,29 @@
 # **Business Logic Services (BLS)**
 
 It's based on **RESTful** web service technology.  
-This module performs manipulation of the data and decisions. It receives requests from [User Interface](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Telegram-Bot) and from the [Process Centric Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Process-Centric-Services) and gets the data from the [Storage Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Storage-Services) to send results back.
+This service performs manipulation of the data and decisions. It receives requests from [User Interface](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Telegram-Bot) and from the [Process Centric Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Process-Centric-Services) modules and gets the data from the [Storage Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Storage-Services) module to send results back.
 
 ***
 
 ### Person
-* **readPersonListDetails()**
-* **readPersonDetails(idPerson)**
-* **insertNewPerson(Person)**
-* **updatePerson(idPerson, Person)**
-* **deletePerson(idPerson)**
-* **readCurrentHealthDetails(idPerson)**
-* **readHistoryHealthDetails(idPerson)**
+* **readPersonListDetails()** --> List<Person>
+* **readPersonDetails(idPerson)** --> Person
+* **insertNewPerson(Person)** --> idPerson
+* **updatePerson(idPerson, Person)** --> idPerson
+* **deletePerson(idPerson)** 
+* **readCurrentHealthDetails(idPerson)** --> List<Measure>
+* **readHistoryHealthDetails(idPerson)** --> List<Measure>
 
 ### Goal
-* **readGoalListDetails(idPerson)**
-* **insertNewGoal(idPerson, Goal)**
+* **readGoalListDetails(idPerson)** --> List<Goal>
+* **insertNewGoal(idPerson, Goal)** --> idGoal
 * **readMotivationGoal(idPerson, measureName)**
 
 ### Measure
-* **readMeasureDetails(idPerson, measureName)**
-* **insertNewMeasure(idPerson, Measure)**
+* **readMeasureDetails(idPerson, measureName)** --> List<Measure>
+* **insertNewMeasure(idPerson, Measure)** --> idMeasure
 * **comparisonValueOfMeasure(idPerson, measureName)**
 * **readMotivationHealth(idPerson, measureName)**
 
 ### MeasureDefinition
-* **readMeasureDefintion()**
+* **readMeasureDefintion()** --> List<MeasureDefinition>
