@@ -6,24 +6,30 @@ This service redirects the requests for the data sources from the upper level to
 ***
 
 ### Person
-* **readPersonListDetails()**
-* **readPersonDetails(idPerson)**
-* **insertNewPerson(Person)**
-* **updatePerson(idPerson, Person)**
+* **getPersonList()** --> List<Person>
+* **getPerson(idPerson)** --> Person
+* **createPerson(Person)** --> idPerson
+* **updatePerson(idPerson, Person)** --> idPerson
 * **deletePerson(idPerson)**
-* **readCurrentHealthDetails(idPerson)**
-* **readHistoryHealthDetails(idPerson)**
+* **getHistoryHealth(idPerson)** --> List<Measure>
+* **getCount()** --> integer
 
 ### Goal
-* **readGoalListDetails(idPerson)**
-* **insertNewGoal(idPerson, Goal)**
-* **readMotivationGoal(idPerson, measureName)**
+* **getGoalList()** --> List<Goal>
+* **getGoal(idPerson, measureName)** --> List<Goal>
+* **createGoal(Goal)** --> idGoal
+* **updateGoal(idPerson, Goal)** --> idGoal
+* **deleteGoal(idPerson, idGoal)**
 
 ### Measure
-* **readMeasureDetails(idPerson, measureName)**
-* **insertNewMeasure(idPerson, Measure)**
-* **comparisonValueOfMeasure(idPerson, measureName)**
-* **readMotivationHealth(idPerson, measureName)**
+* **getMeasure(idPerson, measureName)** --> List<Measure>
+* **createMeasure(Measure)** --> idMeasure
+* **updateMeasure(idPerson, Measure)** --> idMeasure
+* **deleteMeasure(idPerson, idMeasure)**
 
 ### MeasureDefinition
-* **readMeasureDefintion()**
+* **getMeasureDefintion()** --> List<MeasureDefinition>
+
+### External APIs
+* **getQuote()**
+* **getPicture()**
