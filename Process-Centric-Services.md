@@ -1,7 +1,7 @@
 # **Process Centric Services (PCS)**
 
 It's based on **RESTful** web service technology.
-This layer receives requests from the [User Interface]() and redirects them to [Business Logic Services]() or to [Storage Services]() modules. This web service implements two integration logics, which call various methods sequentially from the BLS and SS. It acts as a service orchestration.  
+This layer receives requests from the [User Interface](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Telegram-Bot) and redirects them to [Business Logic Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Business-Logic-Services) or to [Storage Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Storage-Services) modules. This web service implements two integration logics, which call various methods sequentially from the BLS and SS. It acts as a service orchestration.  
 
 ***
 
