@@ -1,7 +1,7 @@
 # **Process Centric Services (PCS)**
 
 It's based on **RESTful** web service technology.
-This web service implements two integration logics, which call 5 services sequentially from the [Business Logic Services]() and [Storage Services]() modules. It acts as a service orchestration.  
+This layer receives requests from the [User Interface]() and redirects them to [Business Logic Services]() or to [Storage Services]() modules. This web service implements two integration logics, which call various methods sequentially from the BLS and SS. It acts as a service orchestration.  
 
 ***
 
