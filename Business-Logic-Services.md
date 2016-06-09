@@ -29,12 +29,3 @@ This module performs manipulation of the data and decisions. It receives request
 
 ### MeasureDefinition
 * **readMeasureDefintion()**
-
-
-### II° Integration Logic: verifyGoal(idPerson, measureName)
-* **readPersonDetails(idPerson)** --> BLS
-* **updateGoal(idPerson, idGoal, inputGoalJSON)** --> SS
-* **getPerson(idPerson)** --> SS
-* **getMotivationGoal(idPerson, measureName)** --> BLS
-* **getMeasureTypes()** --> SS
-* **getPicture()** --> SS
