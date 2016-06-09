@@ -1,1 +1,1 @@
-# **Technologies used**
+# **Tools and technologies used**
