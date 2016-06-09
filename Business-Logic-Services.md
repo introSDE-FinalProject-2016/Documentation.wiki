@@ -25,7 +25,5 @@ This module performs manipulation of the data and decisions. It receives request
 * **comparisonValueOfMeasure(idPerson, measureName)**
 * **readMotivationHealth(idPerson, measureName)**
 
-
-
 ### MeasureDefinition
 * **readMeasureDefintion()**
