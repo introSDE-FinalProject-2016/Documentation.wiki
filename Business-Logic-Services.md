@@ -1,15 +1,34 @@
-# **Business Logic Services**
+# **Business Logic Services (BLS)**
 
 It's based on **RESTful** web service technology.  
-This web service implements two integration logics, which call 5 services sequentially from the [Business Logic Services]() and [Storage Services]() modules. It acts as a service orchestration.  
+This module performs manipulation of the data and decisions. It receives requests from [User Interface](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Telegram-Bot) and from the [Process Centric Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Process-Centric-Services) and gets the data from the [Storage Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Storage-Services) to send results back.
 
 ***
 
-### I° Integration Logic: comparisonValue(idPerson, measureName)
-* **readPersonDetails(idPerson)** --> BLS
-* **comparisonValueOfMeasure(idPerson, measureName)** --> BLS
-* **readMeasureTypes()** --> SS
-* **getQuote()** --> SS
+### Person
+* **readPersonListDetails()**
+* **readPersonDetails(idPerson)**
+* **insertNewPerson(Person)**
+* **updatePerson(idPerson, Person)**
+* **deletePerson(idPerson)**
+* **readCurrentHealthDetails(idPerson)**
+* **readHistoryHealthDetails(idPerson)**
+
+### Goal
+* **readGoalListDetails(idPerson)**
+* **insertNewGoal(idPerson, Goal)**
+* **readMotivationGoal(idPerson, measureName)**
+
+### Measure
+* **readMeasureDetails(idPerson, measureName)**
+* **insertNewMeasure(idPerson, Measure)**
+* **comparisonValueOfMeasure(idPerson, measureName)**
+* **readMotivationHealth(idPerson, measureName)**
+
+
+
+### MeasureDefinition
+* **readMeasureDefintion()**
 
 
 ### II° Integration Logic: verifyGoal(idPerson, measureName)
