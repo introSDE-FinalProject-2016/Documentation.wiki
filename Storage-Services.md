@@ -1,7 +1,7 @@
 # **Storage Services (SS)**
 
 It's based on **RESTful** web service technology.  
-This service redirects the requests for the data sources from the upper level to the correct web service. CRUD operation on the entities redirected to the [Local Database Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Local-Database-Services) module. Finally, the [Adapter Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Adapter-Services) for getting picture and motivation quote. 
+This service redirects the requests for the data sources from the upper level to the correct web service. CRUD operation on the entities redirected to the [Local Database Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Local-Database-Services) module. Finally, the [Adapter Services](https://github.com/introSDE-FinalProject-2016/Documentation/wiki/Adapter-Services) module for getting picture and motivation quote. 
 
 ***
 
