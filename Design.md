@@ -1,4 +1,4 @@
-# **Phase 1: Design**
+# **Phase 2: Design**
 
 * [ER-Diagram]()  
 * [Software Architecture]()  
