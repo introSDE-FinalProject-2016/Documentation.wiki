@@ -8,4 +8,4 @@ The goals which are possible to set are:
 * drinking at least 3 litres of water a day.
 
 But you are welcome to change the goals according to your wish.  
-The system keeps track of goals that were defined by users and send a feedback on the progress toward achieving goals. If the user doesn't reach the goal, the system sends its motivational quote that will help his/her not to give up on the way to healthier lifestyle.
+The system keeps track of goals that were defined by users and send a feedback on the progress toward achieving goals. If the user doesn't reach at least one goal, the system sends its motivational pictures that will help his/her not to give up on the way to healthier lifestyle.
