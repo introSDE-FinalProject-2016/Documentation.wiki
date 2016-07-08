@@ -17,13 +17,15 @@ This service performs manipulation of the data and decisions. It receives reques
 ### Goal
 * **readGoalListDetails(idPerson)** --> List<Goal>
 * **insertNewGoal(idPerson, Goal)** --> idGoal
+* **readGoalByMeasureName(idPerson, measureName)** --> List<Goal>
 * **readMotivationGoal(idPerson, measureName)**
 
 ### Measure
 * **readMeasureDetails(idPerson, measureName)** --> List<Measure>
 * **insertNewMeasure(idPerson, Measure)** --> idMeasure
-* **comparisonValueOfMeasure(idPerson, measureName)**
+* **readMeasureByMeasureName(idPerson, measureName)** --> List<Measure>
 * **readMotivationHealth(idPerson, measureName)**
+* **checkMeasureWithGoal(idPerson, idMeasure)** --> Boolean
 
 ### MeasureDefinition
 * **readMeasureDefintion()** --> List<MeasureDefinition>
