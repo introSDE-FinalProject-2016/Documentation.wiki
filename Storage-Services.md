@@ -32,4 +32,5 @@ This service redirects the requests for the data sources from the upper level to
 
 ### External APIs
 * **getQuote()**
-* **getPicture()**
+* **getPictureGood()**
+* **getPictureBad()**
