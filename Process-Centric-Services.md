@@ -5,17 +5,15 @@ This service receives requests from the [User Interface](https://github.com/intr
 
 ***
 
-### I° Integration Logic: comparisonValue(idPerson, measureName)
-* **readPersonDetails(idPerson)** --> BLS
-* **comparisonValueOfMeasure(idPerson, measureName)** --> BLS
-* **readMeasureTypes()** --> SS
-* **getQuote()** --> SS
+### I° Integration Logic: insertNewMeasure(idPerson, measureName, measureValue)
+* **setMeasure(idPerson, measureName, value)** --> SS (save a new measure into DB)
+* **checkGoal(idPerson, Measure)** --> BLS (check if the new measure satiesfies a goal)
+* **getMotivationQuote()** --> BLS (return a motivation quote)
+* **getCurrentHealth()** --> BLS (send list of current measures to the client)
 
 
-### II° Integration Logic: verifyGoal(idPerson, measureName)
-* **readPersonDetails(idPerson)** --> BLS
-* **updateGoal(idPerson, idGoal, inputGoalJSON)** --> SS
-* **getPerson(idPerson)** --> SS
-* **getMotivationGoal(idPerson, measureName)** --> BLS
-* **getMeasureTypes()** --> SS
-* **getPicture()** --> SS
+### II° Integration Logic: countGoalsAchieved(idPerson) 
+* **getListGoals(idPerson)** --> BLS (get list of goals)
+* **getPictureForGoalAchieved()** --> SS (return picture associated if an achieved goal)
+* **getPictureForGoalNotAchieved()** --> SS (return picture associated if an not achieved goal)
+* **getGoalsListAchieved(idPerson)** --> BLS (send list of achieved goals to the client)
